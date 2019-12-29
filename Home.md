@@ -8,3 +8,5 @@ responder?
 de estos casos?
 3.2. Identificación y tratamiento de valores extremos.
 4. Análisis de los datos.
+
+El archivo "PRAC2Tipología y ciclo de vida de los datos.pdf" contiene la descripción de las actividades y acciones realizadas en lenguaje R para lograr los objetivos de la práctica.
